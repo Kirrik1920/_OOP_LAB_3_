@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bank name="Broken" country="Ukraine"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="bank.xsd">
+    <Deposit id="dep1">
+        <Name>No Type Bank</Name>
+        <Country>Ukraine</Country>
+        <Depositor>Invalid Depositor</Depositor>
+        <AccountId>UA000000</AccountId>
+        <AmountOnDeposit currency="UAH">-10.00</AmountOnDeposit>
+        <Profitability>150.00</Profitability>
+        <TimeConstraints unit="months">0</TimeConstraints>
+    </Deposit>
+</Bank>
+

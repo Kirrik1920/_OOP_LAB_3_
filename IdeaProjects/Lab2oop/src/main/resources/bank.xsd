@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
+
+    <xs:simpleType name="DepositCategory">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="demand"/>
+            <xs:enumeration value="term"/>
+            <xs:enumeration value="settlement"/>
+            <xs:enumeration value="accumulative"/>
+            <xs:enumeration value="savings"/>
+            <xs:enumeration value="metal"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="CurrencyCode">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="UAH"/>
+            <xs:enumeration value="USD"/>
+            <xs:enumeration value="EUR"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="AccountIdentifier">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[A-Z]{2}\\d{6,20}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="PositiveMoney">
+        <xs:restriction base="xs:decimal">
+            <xs:minExclusive value="0"/>
+            <xs:totalDigits value="12"/>
+            <xs:fractionDigits value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="ProfitabilityType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0"/>
+            <xs:maxInclusive value="100"/>
+            <xs:fractionDigits value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="TimeValue">
+        <xs:restriction base="xs:positiveInteger">
+            <xs:maxInclusive value="120"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="TimeUnit">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="days"/>
+            <xs:enumeration value="months"/>
+            <xs:enumeration value="years"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:complexType name="AmountType">
+        <xs:simpleContent>
+            <xs:extension base="PositiveMoney">
+                <xs:attribute name="currency" type="CurrencyCode" use="required"/>
+            </xs:extension>
+        </xs:simpleContent>
+    </xs:complexType>
+
+    <xs:complexType name="TimeConstraintsType">
+        <xs:simpleContent>
+            <xs:extension base="TimeValue">
+                <xs:attribute name="unit" type="TimeUnit" use="required"/>
+            </xs:extension>
+        </xs:simpleContent>
+    </xs:complexType>
+
+    <xs:complexType name="DepositType">
+        <xs:sequence>
+            <xs:element name="Name" type="xs:string"/>
+            <xs:element name="Country" type="xs:string"/>
+            <xs:element name="Depositor" type="xs:string"/>
+            <xs:element name="AccountId" type="AccountIdentifier"/>
+            <xs:element name="AmountOnDeposit" type="AmountType"/>
+            <xs:element name="Profitability" type="ProfitabilityType"/>
+            <xs:element name="TimeConstraints" type="TimeConstraintsType"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+        <xs:attribute name="type" type="DepositCategory" use="required"/>
+    </xs:complexType>
+
+    <xs:element name="Bank">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Deposit" type="DepositType" maxOccurs="unbounded"/>
+            </xs:sequence>
+            <xs:attribute name="name" type="xs:string" use="required"/>
+            <xs:attribute name="country" type="xs:string" use="required"/>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
+

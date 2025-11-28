@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bank name="Global Deposits UA"
+      country="Ukraine"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="bank.xsd">
+
+    <Deposit id="dep1" type="demand">
+        <Name>Future Bank</Name>
+        <Country>Ukraine</Country>
+        <Depositor>Olena Sydorenko</Depositor>
+        <AccountId>UA123456789012</AccountId>
+        <AmountOnDeposit currency="UAH">150000.00</AmountOnDeposit>
+        <Profitability>7.50</Profitability>
+        <TimeConstraints unit="months">12</TimeConstraints>
+    </Deposit>
+
+    <Deposit id="dep2" type="term">
+        <Name>Dnipro Finance</Name>
+        <Country>Ukraine</Country>
+        <Depositor>Andrii Shevchenko</Depositor>
+        <AccountId>UA998877665544</AccountId>
+        <AmountOnDeposit currency="USD">12000.00</AmountOnDeposit>
+        <Profitability>5.80</Profitability>
+        <TimeConstraints unit="months">24</TimeConstraints>
+    </Deposit>
+
+    <Deposit id="dep3" type="settlement">
+        <Name>Kyiv Mutual</Name>
+        <Country>Poland</Country>
+        <Depositor>Marta Kowalska</Depositor>
+        <AccountId>PL445566778899</AccountId>
+        <AmountOnDeposit currency="EUR">8900.00</AmountOnDeposit>
+        <Profitability>1.20</Profitability>
+        <TimeConstraints unit="months">6</TimeConstraints>
+    </Deposit>
+
+    <Deposit id="dep4" type="accumulative">
+        <Name>Danube Trust</Name>
+        <Country>Austria</Country>
+        <Depositor>Petro Melnyk</Depositor>
+        <AccountId>AT330044556677</AccountId>
+        <AmountOnDeposit currency="EUR">20500.00</AmountOnDeposit>
+        <Profitability>4.40</Profitability>
+        <TimeConstraints unit="months">36</TimeConstraints>
+    </Deposit>
+
+    <Deposit id="dep5" type="metal">
+        <Name>Silver Reserve</Name>
+        <Country>Switzerland</Country>
+        <Depositor>Svitlana Horbunova</Depositor>
+        <AccountId>CH220033445566</AccountId>
+        <AmountOnDeposit currency="USD">45000.00</AmountOnDeposit>
+        <Profitability>3.10</Profitability>
+        <TimeConstraints unit="years">5</TimeConstraints>
+    </Deposit>
+
+    <Deposit id="dep6" type="savings">
+        <Name>Carpathian Savings</Name>
+        <Country>Ukraine</Country>
+        <Depositor>Dmytro Bondar</Depositor>
+        <AccountId>UA556677889900</AccountId>
+        <AmountOnDeposit currency="UAH">300000.00</AmountOnDeposit>
+        <Profitability>9.25</Profitability>
+        <TimeConstraints unit="months">18</TimeConstraints>
+    </Deposit>
+
+</Bank>
+

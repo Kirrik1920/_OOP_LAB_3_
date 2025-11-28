@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#1B4965</color>
+    <color name="primaryDarkColor">#0A2F44</color>
+    <color name="accentColor">#FFB703</color>
+    <color name="cellDefault">#FFFAFAFA</color>
+    <color name="cellShip">#FFD9F2FF</color>
+    <color name="cellHit">#FFFF6B6B</color>
+    <color name="cellMiss">#FFE0E0E0</color>
+    <color name="launcher_background">#1B4965</color>
+</resources>
+
+

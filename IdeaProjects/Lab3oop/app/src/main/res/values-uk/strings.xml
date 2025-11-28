@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Морський бій</string>
+    <string name="action_reset">Перезапустити гру</string>
+    <string name="status_player_turn">Ваш хід. Оберіть клітинку на полі суперника.</string>
+    <string name="status_cell_used">Цю клітинку вже було обстріляно. Спробуйте іншу.</string>
+    <string name="status_player_hit">Влучання у %1$d:%2$d!</string>
+    <string name="status_player_miss">Промах у %1$d:%2$d.</string>
+    <string name="status_player_win">Перемога! Ви знищили останній корабель.</string>
+    <string name="status_computer_hit">Комп&#39;ютер влучив по %1$d:%2$d.</string>
+    <string name="status_computer_miss">Комп&#39;ютер промахнувся у %1$d:%2$d.</string>
+    <string name="status_computer_win">Поразка. Комп&#39;ютер розбив ваш флот.</string>
+    <string name="label_player_board">Ваше поле</string>
+    <string name="label_computer_board">Поле суперника</string>
+    <string name="cell_hit">Х</string>
+    <string name="cell_miss">О</string>
+    <string name="cell_ship">К</string>
+
+    <string-array name="language_names">
+        <item>English</item>
+        <item>Українська</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>en</item>
+        <item>uk</item>
+    </string-array>
+</resources>
+
+
